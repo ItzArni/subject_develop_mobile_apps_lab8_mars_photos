@@ -1,0 +1,41 @@
+com.example.marsphotos.test.app-lifecycle-runtime-release-0 /Users/genri/.gradle/caches/8.10/transforms/0ce0eac49cd24435729c4d84fe4ec21b/transformed/lifecycle-runtime-release/res
+com.example.marsphotos.test.app-runtime-release-1 /Users/genri/.gradle/caches/8.10/transforms/1cfa34f610c4181452a5a0b9a32b41f9/transformed/runtime-release/res
+com.example.marsphotos.test.app-graphics-path-1.0.1-2 /Users/genri/.gradle/caches/8.10/transforms/214c95aeb3263e3808b132ffa2daa60a/transformed/graphics-path-1.0.1/res
+com.example.marsphotos.test.app-core-ktx-1.13.1-3 /Users/genri/.gradle/caches/8.10/transforms/275ac0dd4866434b2d18685429f7d42a/transformed/core-ktx-1.13.1/res
+com.example.marsphotos.test.app-ui-geometry-release-4 /Users/genri/.gradle/caches/8.10/transforms/331ec143360b6571c240854d3b37ea82/transformed/ui-geometry-release/res
+com.example.marsphotos.test.app-activity-ktx-1.8.2-5 /Users/genri/.gradle/caches/8.10/transforms/427bd41719d39163984e1c9c108eccab/transformed/activity-ktx-1.8.2/res
+com.example.marsphotos.test.app-navigation-testing-2.8.5-6 /Users/genri/.gradle/caches/8.10/transforms/58413af1ca13d8d63e815ceb9f2b8409/transformed/navigation-testing-2.8.5/res
+com.example.marsphotos.test.app-core-1.13.1-7 /Users/genri/.gradle/caches/8.10/transforms/5d712ed27ddae7614ce5f00e96a04711/transformed/core-1.13.1/res
+com.example.marsphotos.test.app-lifecycle-livedata-core-2.8.7-8 /Users/genri/.gradle/caches/8.10/transforms/60a9584ccfca4a5b81ac9202554ff715/transformed/lifecycle-livedata-core-2.8.7/res
+com.example.marsphotos.test.app-savedstate-1.2.1-9 /Users/genri/.gradle/caches/8.10/transforms/61d594797c4e6fc8b68ef0bebfc69847/transformed/savedstate-1.2.1/res
+com.example.marsphotos.test.app-ui-util-release-10 /Users/genri/.gradle/caches/8.10/transforms/65426b0e948aae570a41af72be44fce3/transformed/ui-util-release/res
+com.example.marsphotos.test.app-ui-unit-release-11 /Users/genri/.gradle/caches/8.10/transforms/65e35abb02b16c245286b70140ca0020/transformed/ui-unit-release/res
+com.example.marsphotos.test.app-activity-1.8.2-12 /Users/genri/.gradle/caches/8.10/transforms/69151436f1f8af5b6b8b7f6752154ad5/transformed/activity-1.8.2/res
+com.example.marsphotos.test.app-lifecycle-runtime-testing-2.8.7-13 /Users/genri/.gradle/caches/8.10/transforms/7449d3342af662b9e1ab9b603f1a6320/transformed/lifecycle-runtime-testing-2.8.7/res
+com.example.marsphotos.test.app-customview-poolingcontainer-1.0.0-14 /Users/genri/.gradle/caches/8.10/transforms/7d31f0c385ec620e894a64e0702f48bb/transformed/customview-poolingcontainer-1.0.0/res
+com.example.marsphotos.test.app-core-1.7.0-15 /Users/genri/.gradle/caches/8.10/transforms/7d5b08ba35295f65c87a571405f0ff64/transformed/core-1.7.0/res
+com.example.marsphotos.test.app-runtime-saveable-release-16 /Users/genri/.gradle/caches/8.10/transforms/814b976bbbfcf1a0c416f3900a02519c/transformed/runtime-saveable-release/res
+com.example.marsphotos.test.app-startup-runtime-1.1.1-17 /Users/genri/.gradle/caches/8.10/transforms/826c0647f05171a9e8714f5a7fcd5ed7/transformed/startup-runtime-1.1.1/res
+com.example.marsphotos.test.app-profileinstaller-1.3.1-18 /Users/genri/.gradle/caches/8.10/transforms/8a17403f2cf853d468dc69662b521675/transformed/profileinstaller-1.3.1/res
+com.example.marsphotos.test.app-ui-test-junit4-release-19 /Users/genri/.gradle/caches/8.10/transforms/93148c14d4f14fb9763b94ffa65e1688/transformed/ui-test-junit4-release/res
+com.example.marsphotos.test.app-emoji2-1.3.0-20 /Users/genri/.gradle/caches/8.10/transforms/9e747fd1a78ef208a6a0dcfbce36c131/transformed/emoji2-1.3.0/res
+com.example.marsphotos.test.app-savedstate-ktx-1.2.1-21 /Users/genri/.gradle/caches/8.10/transforms/9f1162d72819967811987d790cdb3509/transformed/savedstate-ktx-1.2.1/res
+com.example.marsphotos.test.app-lifecycle-runtime-compose-release-22 /Users/genri/.gradle/caches/8.10/transforms/a00b25440ab11c0de08865861c66052f/transformed/lifecycle-runtime-compose-release/res
+com.example.marsphotos.test.app-navigation-common-2.8.5-23 /Users/genri/.gradle/caches/8.10/transforms/a5e5a814f19f1835f476747148cce8b3/transformed/navigation-common-2.8.5/res
+com.example.marsphotos.test.app-navigation-runtime-2.8.5-24 /Users/genri/.gradle/caches/8.10/transforms/aa5d429afed6da5a023184c9bc3850ab/transformed/navigation-runtime-2.8.5/res
+com.example.marsphotos.test.app-annotation-experimental-1.4.1-25 /Users/genri/.gradle/caches/8.10/transforms/b4f3f3373c7442a0a5c6808fd01e3cc2/transformed/annotation-experimental-1.4.1/res
+com.example.marsphotos.test.app-lifecycle-viewmodel-release-26 /Users/genri/.gradle/caches/8.10/transforms/c5902d6bb1e8a729ea9af6adf3bb07c1/transformed/lifecycle-viewmodel-release/res
+com.example.marsphotos.test.app-core-runtime-2.2.0-27 /Users/genri/.gradle/caches/8.10/transforms/c6b0f69747b05ae02bc43a603fc31385/transformed/core-runtime-2.2.0/res
+com.example.marsphotos.test.app-lifecycle-viewmodel-savedstate-2.8.7-28 /Users/genri/.gradle/caches/8.10/transforms/cd01aa572a1d4b9a68d9bac2123aba3e/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.example.marsphotos.test.app-lifecycle-viewmodel-ktx-2.8.7-29 /Users/genri/.gradle/caches/8.10/transforms/d1bfca3d3641249583059bf36f3c8306/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.example.marsphotos.test.app-lifecycle-runtime-ktx-release-30 /Users/genri/.gradle/caches/8.10/transforms/d6313eeafd8219f1fdb2a5eb3a030315/transformed/lifecycle-runtime-ktx-release/res
+com.example.marsphotos.test.app-lifecycle-process-2.8.7-31 /Users/genri/.gradle/caches/8.10/transforms/de496fb72254d5ef02bbb62273d1a0d4/transformed/lifecycle-process-2.8.7/res
+com.example.marsphotos.test.app-ui-graphics-release-32 /Users/genri/.gradle/caches/8.10/transforms/e150fa2d5fa1f1cf2073f8b2ed28cabe/transformed/ui-graphics-release/res
+com.example.marsphotos.test.app-ui-release-33 /Users/genri/.gradle/caches/8.10/transforms/ef02f8d2e2ac082dc8a26294ff4776b3/transformed/ui-release/res
+com.example.marsphotos.test.app-ui-text-release-34 /Users/genri/.gradle/caches/8.10/transforms/f420dd7bc9fb5763f734ba58881f9e5d/transformed/ui-text-release/res
+com.example.marsphotos.test.app-activity-compose-1.8.2-35 /Users/genri/.gradle/caches/8.10/transforms/f62cb10708874bb0a4b7e8c93023da7c/transformed/activity-compose-1.8.2/res
+com.example.marsphotos.test.app-ui-test-release-36 /Users/genri/.gradle/caches/8.10/transforms/f831908ab12b425d67355a56125aeffc/transformed/ui-test-release/res
+com.example.marsphotos.test.app-androidTest-37 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/generated/res/resValues/androidTest/debug
+com.example.marsphotos.test.app-mergeDebugAndroidTestResources-38 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.marsphotos.test.app-mergeDebugAndroidTestResources-39 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.marsphotos.test.app-debugAndroidTest-40 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

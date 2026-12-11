@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.marsphotos.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.loading_failed"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="18"
+            column="13"
+            startOffset="710"
+            endLine="18"
+            endColumn="34"
+            endOffset="731"/>
+        <location id="R.string.mars_photo"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="22"
+            column="13"
+            startOffset="923"
+            endLine="22"
+            endColumn="30"
+            endOffset="940"/>
+        <location id="R.string.retry"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="20"
+            column="13"
+            startOffset="839"
+            endLine="20"
+            endColumn="25"
+            endOffset="851"/>
+        <location id="R.string.placeholder_result"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="19"
+            column="13"
+            startOffset="768"
+            endLine="19"
+            endColumn="38"
+            endOffset="793"/>
+        <location id="R.string.loading"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="21"
+            column="13"
+            startOffset="879"
+            endLine="21"
+            endColumn="27"
+            endOffset="893"/>
+        <location id="R.drawable.ic_connection_error"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/ic_connection_error.xml"
+            line="16"
+            column="1"
+            startOffset="637"
+            endLine="25"
+            endColumn="10"
+            endOffset="1334"/>
+        <entry
+            name="model"
+            string="drawable[ic_broken_image(U),ic_connection_error(D),ic_launcher_background(U),ic_launcher_foreground(U),loading_img(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U),loading_failed(D),placeholder_result(D),retry(D),loading(D),mars_photo(D)],style[Theme_MarsPhotos(U)];5^2^3,6^2^3;;;"/>
+    </map>
+
+</incidents>

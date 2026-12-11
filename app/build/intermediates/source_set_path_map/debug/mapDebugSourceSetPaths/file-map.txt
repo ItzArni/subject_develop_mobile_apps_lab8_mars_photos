@@ -1,0 +1,60 @@
+com.example.marsphotos.app-animation-core-release-0 /Users/genri/.gradle/caches/8.10/transforms/04db4cf27fd8f4f76921290ca97272fb/transformed/animation-core-release/res
+com.example.marsphotos.app-lifecycle-viewmodel-compose-release-1 /Users/genri/.gradle/caches/8.10/transforms/0b0ec0152e10d6e85523d7a9145beb9f/transformed/lifecycle-viewmodel-compose-release/res
+com.example.marsphotos.app-lifecycle-runtime-release-2 /Users/genri/.gradle/caches/8.10/transforms/0ce0eac49cd24435729c4d84fe4ec21b/transformed/lifecycle-runtime-release/res
+com.example.marsphotos.app-navigation-common-ktx-2.8.5-3 /Users/genri/.gradle/caches/8.10/transforms/12ab31251ae69ed0a3b0a7f069442c2d/transformed/navigation-common-ktx-2.8.5/res
+com.example.marsphotos.app-runtime-release-4 /Users/genri/.gradle/caches/8.10/transforms/1cfa34f610c4181452a5a0b9a32b41f9/transformed/runtime-release/res
+com.example.marsphotos.app-graphics-path-1.0.1-5 /Users/genri/.gradle/caches/8.10/transforms/214c95aeb3263e3808b132ffa2daa60a/transformed/graphics-path-1.0.1/res
+com.example.marsphotos.app-navigation-compose-2.8.5-6 /Users/genri/.gradle/caches/8.10/transforms/26b24da2d0bd9d88414e3c12ffa04c23/transformed/navigation-compose-2.8.5/res
+com.example.marsphotos.app-core-ktx-1.13.1-7 /Users/genri/.gradle/caches/8.10/transforms/275ac0dd4866434b2d18685429f7d42a/transformed/core-ktx-1.13.1/res
+com.example.marsphotos.app-material3-release-8 /Users/genri/.gradle/caches/8.10/transforms/329b5c012107c3bf5fd10a0a624ed3d7/transformed/material3-release/res
+com.example.marsphotos.app-ui-geometry-release-9 /Users/genri/.gradle/caches/8.10/transforms/331ec143360b6571c240854d3b37ea82/transformed/ui-geometry-release/res
+com.example.marsphotos.app-ui-tooling-release-10 /Users/genri/.gradle/caches/8.10/transforms/36fb059d18a3787e3ffc073eee705ee9/transformed/ui-tooling-release/res
+com.example.marsphotos.app-foundation-layout-release-11 /Users/genri/.gradle/caches/8.10/transforms/408b76dc6faaefd4218848256a481259/transformed/foundation-layout-release/res
+com.example.marsphotos.app-material-icons-core-release-12 /Users/genri/.gradle/caches/8.10/transforms/4214d6237d5d3fc3a816f4b089b1a174/transformed/material-icons-core-release/res
+com.example.marsphotos.app-activity-ktx-1.8.2-13 /Users/genri/.gradle/caches/8.10/transforms/427bd41719d39163984e1c9c108eccab/transformed/activity-ktx-1.8.2/res
+com.example.marsphotos.app-core-1.13.1-14 /Users/genri/.gradle/caches/8.10/transforms/5d712ed27ddae7614ce5f00e96a04711/transformed/core-1.13.1/res
+com.example.marsphotos.app-lifecycle-livedata-core-2.8.7-15 /Users/genri/.gradle/caches/8.10/transforms/60a9584ccfca4a5b81ac9202554ff715/transformed/lifecycle-livedata-core-2.8.7/res
+com.example.marsphotos.app-savedstate-1.2.1-16 /Users/genri/.gradle/caches/8.10/transforms/61d594797c4e6fc8b68ef0bebfc69847/transformed/savedstate-1.2.1/res
+com.example.marsphotos.app-ui-util-release-17 /Users/genri/.gradle/caches/8.10/transforms/65426b0e948aae570a41af72be44fce3/transformed/ui-util-release/res
+com.example.marsphotos.app-ui-unit-release-18 /Users/genri/.gradle/caches/8.10/transforms/65e35abb02b16c245286b70140ca0020/transformed/ui-unit-release/res
+com.example.marsphotos.app-activity-1.8.2-19 /Users/genri/.gradle/caches/8.10/transforms/69151436f1f8af5b6b8b7f6752154ad5/transformed/activity-1.8.2/res
+com.example.marsphotos.app-ui-tooling-preview-release-20 /Users/genri/.gradle/caches/8.10/transforms/69aca5f01376b7e5cd8003d0b9d78183/transformed/ui-tooling-preview-release/res
+com.example.marsphotos.app-material3-window-size-class-release-21 /Users/genri/.gradle/caches/8.10/transforms/7423e3e2d261cb1784c36dd853d69eb1/transformed/material3-window-size-class-release/res
+com.example.marsphotos.app-customview-poolingcontainer-1.0.0-22 /Users/genri/.gradle/caches/8.10/transforms/7d31f0c385ec620e894a64e0702f48bb/transformed/customview-poolingcontainer-1.0.0/res
+com.example.marsphotos.app-runtime-saveable-release-23 /Users/genri/.gradle/caches/8.10/transforms/814b976bbbfcf1a0c416f3900a02519c/transformed/runtime-saveable-release/res
+com.example.marsphotos.app-startup-runtime-1.1.1-24 /Users/genri/.gradle/caches/8.10/transforms/826c0647f05171a9e8714f5a7fcd5ed7/transformed/startup-runtime-1.1.1/res
+com.example.marsphotos.app-ui-tooling-data-release-25 /Users/genri/.gradle/caches/8.10/transforms/86ca0681f8e49892197c2826a5b76db2/transformed/ui-tooling-data-release/res
+com.example.marsphotos.app-profileinstaller-1.3.1-26 /Users/genri/.gradle/caches/8.10/transforms/8a17403f2cf853d468dc69662b521675/transformed/profileinstaller-1.3.1/res
+com.example.marsphotos.app-window-1.0.0-27 /Users/genri/.gradle/caches/8.10/transforms/8d9424196b10e6ceb089b001c42c5288/transformed/window-1.0.0/res
+com.example.marsphotos.app-material-ripple-release-28 /Users/genri/.gradle/caches/8.10/transforms/9de4a6d5a81a1c647a2b1449393e568d/transformed/material-ripple-release/res
+com.example.marsphotos.app-emoji2-1.3.0-29 /Users/genri/.gradle/caches/8.10/transforms/9e747fd1a78ef208a6a0dcfbce36c131/transformed/emoji2-1.3.0/res
+com.example.marsphotos.app-savedstate-ktx-1.2.1-30 /Users/genri/.gradle/caches/8.10/transforms/9f1162d72819967811987d790cdb3509/transformed/savedstate-ktx-1.2.1/res
+com.example.marsphotos.app-lifecycle-runtime-compose-release-31 /Users/genri/.gradle/caches/8.10/transforms/a00b25440ab11c0de08865861c66052f/transformed/lifecycle-runtime-compose-release/res
+com.example.marsphotos.app-ui-test-manifest-1.7.2-32 /Users/genri/.gradle/caches/8.10/transforms/a2665e38a19997c6dc19a3da87c14f1c/transformed/ui-test-manifest-1.7.2/res
+com.example.marsphotos.app-navigation-common-2.8.5-33 /Users/genri/.gradle/caches/8.10/transforms/a5e5a814f19f1835f476747148cce8b3/transformed/navigation-common-2.8.5/res
+com.example.marsphotos.app-navigation-runtime-2.8.5-34 /Users/genri/.gradle/caches/8.10/transforms/aa5d429afed6da5a023184c9bc3850ab/transformed/navigation-runtime-2.8.5/res
+com.example.marsphotos.app-appcompat-resources-1.6.1-35 /Users/genri/.gradle/caches/8.10/transforms/ab2ea649f3af9a5ea2df99898ce178ec/transformed/appcompat-resources-1.6.1/res
+com.example.marsphotos.app-annotation-experimental-1.4.1-36 /Users/genri/.gradle/caches/8.10/transforms/b4f3f3373c7442a0a5c6808fd01e3cc2/transformed/annotation-experimental-1.4.1/res
+com.example.marsphotos.app-lifecycle-viewmodel-release-37 /Users/genri/.gradle/caches/8.10/transforms/c5902d6bb1e8a729ea9af6adf3bb07c1/transformed/lifecycle-viewmodel-release/res
+com.example.marsphotos.app-core-runtime-2.2.0-38 /Users/genri/.gradle/caches/8.10/transforms/c6b0f69747b05ae02bc43a603fc31385/transformed/core-runtime-2.2.0/res
+com.example.marsphotos.app-lifecycle-viewmodel-savedstate-2.8.7-39 /Users/genri/.gradle/caches/8.10/transforms/cd01aa572a1d4b9a68d9bac2123aba3e/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.example.marsphotos.app-lifecycle-viewmodel-ktx-2.8.7-40 /Users/genri/.gradle/caches/8.10/transforms/d1bfca3d3641249583059bf36f3c8306/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.example.marsphotos.app-navigation-runtime-ktx-2.8.5-41 /Users/genri/.gradle/caches/8.10/transforms/d5c580b8c9b8cd8159244f80a342de9a/transformed/navigation-runtime-ktx-2.8.5/res
+com.example.marsphotos.app-lifecycle-runtime-ktx-release-42 /Users/genri/.gradle/caches/8.10/transforms/d6313eeafd8219f1fdb2a5eb3a030315/transformed/lifecycle-runtime-ktx-release/res
+com.example.marsphotos.app-material-release-43 /Users/genri/.gradle/caches/8.10/transforms/d7734cb5a29d92f0bc9b5feda6bc7327/transformed/material-release/res
+com.example.marsphotos.app-lifecycle-process-2.8.7-44 /Users/genri/.gradle/caches/8.10/transforms/de496fb72254d5ef02bbb62273d1a0d4/transformed/lifecycle-process-2.8.7/res
+com.example.marsphotos.app-ui-graphics-release-45 /Users/genri/.gradle/caches/8.10/transforms/e150fa2d5fa1f1cf2073f8b2ed28cabe/transformed/ui-graphics-release/res
+com.example.marsphotos.app-animation-release-46 /Users/genri/.gradle/caches/8.10/transforms/e28d5a322eb3095873bf8a61916a7594/transformed/animation-release/res
+com.example.marsphotos.app-foundation-release-47 /Users/genri/.gradle/caches/8.10/transforms/e7e2e92b61b34af093e00e3fd1702c24/transformed/foundation-release/res
+com.example.marsphotos.app-material-icons-extended-release-48 /Users/genri/.gradle/caches/8.10/transforms/e947cb8dc524667fc9dbb8cc942382f0/transformed/material-icons-extended-release/res
+com.example.marsphotos.app-ui-release-49 /Users/genri/.gradle/caches/8.10/transforms/ef02f8d2e2ac082dc8a26294ff4776b3/transformed/ui-release/res
+com.example.marsphotos.app-coil-base-2.7.0-50 /Users/genri/.gradle/caches/8.10/transforms/f18836aaeeedc0655827c93eeb2efa32/transformed/coil-base-2.7.0/res
+com.example.marsphotos.app-ui-text-release-51 /Users/genri/.gradle/caches/8.10/transforms/f420dd7bc9fb5763f734ba58881f9e5d/transformed/ui-text-release/res
+com.example.marsphotos.app-activity-compose-1.8.2-52 /Users/genri/.gradle/caches/8.10/transforms/f62cb10708874bb0a4b7e8c93023da7c/transformed/activity-compose-1.8.2/res
+com.example.marsphotos.app-pngs-53 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/generated/res/pngs/debug
+com.example.marsphotos.app-resValues-54 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/generated/res/resValues/debug
+com.example.marsphotos.app-packageDebugResources-55 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.marsphotos.app-packageDebugResources-56 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.marsphotos.app-debug-57 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.marsphotos.app-debug-58 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/src/debug/res
+com.example.marsphotos.app-main-59 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_mars_photos/app/src/main/res
